@@ -3,7 +3,7 @@ module onnx_mod
   implicit none
 
   interface
-    subroutine init_model(path) bind(C, name="init_model")
+    subroutine load_model(path) bind(C, name="load_model")
       import :: c_char
       character(kind=c_char) :: path(*)
     end subroutine

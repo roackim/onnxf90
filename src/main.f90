@@ -9,7 +9,7 @@ program test_onnx
   input = [1.0_c_float, 2.0_c_float, 3.0_c_float, 4.0_c_float, &
            5.0_c_float, 6.0_c_float, 7.0_c_float, 8.0_c_float]
 
-  call init_model("model/test_model.onnx"//c_null_char)
+  call load_model("model/test_model.onnx"//c_null_char)
   call run_model(input, output)
 
   print '(A,8(I0,1X))', 'x = ', nint(input)
