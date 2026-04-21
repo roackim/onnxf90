@@ -6,8 +6,7 @@ program test_onnx
   real(c_float) :: input(8)
   real(c_float) :: output(4)
 
-  input = [1.0_c_float, 2.0_c_float, 3.0_c_float, 4.0_c_float, &
-           5.0_c_float, 6.0_c_float, 7.0_c_float, 8.0_c_float]
+  input = [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0]
 
   call load_model("model/test_model.onnx"//c_null_char)
   call run_model(input, output)

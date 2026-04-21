@@ -12,8 +12,8 @@ ONNXRUNTIME_DIR := $(CONDA_PREFIX)
 endif
 endif
 endif
-ONNXRUNTIME_DIR ?= /opt/onnxruntime
 
+ONNXRUNTIME_DIR ?= /opt/onnxruntime
 ONNXRUNTIME_INCLUDE_DIR ?= $(ONNXRUNTIME_DIR)/include
 ONNXRUNTIME_LIB_DIR ?= $(ONNXRUNTIME_DIR)/lib
 

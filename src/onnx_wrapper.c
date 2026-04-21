@@ -6,7 +6,7 @@
 
 // C API reference: https://onnxruntime.ai/docs/api/c/
 
-#include <onnxruntime_c_api.h>
+#include <onnxruntime_c_api.h> // comes from onnxruntime-cpp
 #include <stdio.h>
 #include <stdlib.h>
 
